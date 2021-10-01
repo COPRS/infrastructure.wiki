@@ -6,7 +6,7 @@ The purpose of this trade-off is to evaluate the best runtime to execute contain
 
 Several components compose Kubernetes container management.
 
-[K8S CRI OCI](https://i1.wp.com/github.com/containerd/cri/raw/master/docs/cri.png?resize=640%2C134&ssl=1)
+![K8S CRI OCI](https://i1.wp.com/github.com/containerd/cri/raw/master/docs/cri.png?resize=640%2C134&ssl=1)
 
 We will evaluate here container runtime interfaces (CRI) as well as the container runtime solutions.
 
