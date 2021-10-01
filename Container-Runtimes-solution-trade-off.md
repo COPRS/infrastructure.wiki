@@ -1,5 +1,3 @@
-# Container Runtimes solution trade-off
-
 ## Use cases
 
 The purpose of this trade-off is to evaluate the best runtime to execute containers in the Kubernetes cluster.
