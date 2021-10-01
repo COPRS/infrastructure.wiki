@@ -34,6 +34,8 @@ We will evaluate here container runtime interfaces (CRI) as well as the containe
 
 #### Containerd
 
+Pros:
+
 + very mature since it comes from Docker itself and it is CNCF graduated
 + officially supported by Kubernetes
 + default and officially supported by [AKS](https://azure.microsoft.com/fr-fr/services/kubernetes-service/), [EKS](https://aws.amazon.com/fr/eks/), [GKE](https://cloud.google.com/kubernetes-engine), [k3s](https://k3s.io/)
@@ -43,6 +45,8 @@ We will evaluate here container runtime interfaces (CRI) as well as the containe
 + follow plugin model
 
 #### CRI-O
+
+Pros:
 
 + lightweight
 + its releases follow Kubernetes releases
@@ -60,6 +64,8 @@ Cons:
 
 #### Docker
 
+Pros:
+
 + Very mature: existed before Kubernetes and power clusters since Kubernetes first release.
 + officially supported by Kubernetes
 + compliant with OCI runtimes and OCI images
@@ -72,6 +78,8 @@ Cons:
 - add an unnecessary layer between the runtime and the kubelet
 
 #### PouchContainer
+
+Pros:
 
 + P2P image distribution
 + compatible with old kernel versions
@@ -147,6 +155,8 @@ To evaluate each product, we rely on their official pages and different benchmar
 
 #### crun
 
+Pros:
+
 + very lightweight footprint
 + faster to execute containers
 + binary 50x smaller than runc
@@ -158,6 +168,8 @@ Cons:
 
 #### gVisor
 
+Pros:
+
 + good security
 + raw computing as efficient as runc
 
@@ -166,6 +178,8 @@ Cons:
 - performances loss (networking / IO) due to syscalls overhead
 
 #### Kata Containers
+
+Pros:
 
 + strong security
 + can exploit VM features (like hardware passthrough)
@@ -177,6 +191,8 @@ Cons:
 - heavy memory footprint
 
 #### runc
+
+Pros:
 
 + the default implemented in most CRI
 + officially supported by Containerd and CRI-O
