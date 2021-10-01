@@ -206,8 +206,10 @@ Cons:
 
 ```crun``` offers a scalability boost for spinning up containers faster than runc does. However, in this project, the containers will execute java code in the business workflow. Hence, the speed advantage of crun is insignificant compared to the application and jvm speed.
 
-```gVisor``` and ```Kata containers``` push container security further in protecting the host from possible containers breakout when security is vitally important for the platform. However, it also comes with additional complexity and performances flaws. For this project, such complexity is not necessary and does not reflect our reality.  
-Therefore, we decide to deploy ```runc``` on the Kubernetes nodes and rely on default container security and Kubernetes policies to ensure cluster security.
+```gVisor``` and ```Kata containers``` push container security further in protecting the host from possible containers breakout when security is vitally important for the platform. However, it also comes with additional complexity and performances flaws. For this project, such complexity is not necessary and does not reflect our reality.
+  
+Therefore, we decide to deploy ```runc``` on the Kubernetes nodes and rely on default container security and Kubernetes policies to ensure cluster security.  
+
 ```runc``` is a good choice in most cases as it already proves itself in many Kubernetes clusters in production for its efficiency and stability.
 
 ### References
