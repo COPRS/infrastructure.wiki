@@ -120,26 +120,26 @@ Hashicorp Vault is a tool for securely accessing secrets. A secret is anything t
 
 Bitwarden is a free and open-source password management service that stores sensitive information such as website credentials in an encrypted vault. The Bitwarden platform offers a variety of client applications including a web interface, desktop applications, browser extensions, mobile apps, and a command-line interface. Bitwarden offers a cloud-hosted service as well as the ability to deploy the solution on-premises.
 
--   Cloud native -- \> **Yes** -
--   Server deployment -- \> **Yes** – Multiplatform, mobile included
--   API management -- \> **Yes –** API/CLI/WEB
--   Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
--   Authentication Local/centralized -- \> **Local and Centralized**
--   Security level -- \> **High**
--   Features -- \>
-  -   End-to-end encryption: All cryptographic keys are generated and managed by the client is done locally.
-  -   Zero knowledge encryption: Your data remains encrypted end-to-end with your individual email and Master Password.
-  -   Secure password sharing: A combination of Asymmetric and Symmetric encryption protects sensitive information as it is shared.
-  -   Open source and source available code: The source code for all Bitwarden software products is hosted on GitHub
-  -   Privacy by design: Bitwarden stores all of your logins in an encrypted vault that syncs across all of your devices.
-  -   Security Audit & Compliance: Open source and third-party audited, Bitwarden complies with AICPA SOC2 Type 2 / Privacy Shield, GDPR, and CCPA regulations.
--   Reputation/community --\> **High** – Stackshare Stacks 146 Followers 212 and 8.5K GitHub stars and 720 GitHub forks
--   Licensing -- \> **Open sources**
--   Compatibility with Kubernetes and container technology --\> **Yes**
--   Cost/resources -- \> **free ( 10\$/year for hosted one)**
--   Hardening -- \> **High** –
-  -   AES-CBC 256-bit encryption, salted hashing
-  -   PBKDF2 SHA-256
+- Cloud native -- \> **Yes** -
+- Server deployment -- \> **Yes** – Multiplatform, mobile included
+- API management -- \> **Yes –** API/CLI/WEB
+- Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
+- Authentication Local/centralized -- \> **Local and Centralized**
+- Security level -- \> **High**
+- Features -- \>
+  - End-to-end encryption: All cryptographic keys are generated and managed by the client is done locally.
+  - Zero knowledge encryption: Your data remains encrypted end-to-end with your individual email and Master Password.
+  - Secure password sharing: A combination of Asymmetric and Symmetric encryption protects sensitive information as it is shared.
+  - Open source and source available code: The source code for all Bitwarden software products is hosted on GitHub
+  - Privacy by design: Bitwarden stores all of your logins in an encrypted vault that syncs across all of your devices.
+  - Security Audit & Compliance: Open source and third-party audited, Bitwarden complies with AICPA SOC2 Type 2 / Privacy Shield, GDPR, and CCPA regulations.
+- Reputation/community --\> **High** – Stackshare Stacks 146 Followers 212 and 8.5K GitHub stars and 720 GitHub forks
+- Licensing -- \> **Open sources**
+- Compatibility with Kubernetes and container technology --\> **Yes**
+- Cost/resources -- \> **free ( 10\$/year for hosted one)**
+- Hardening -- \> **High** –
+  - AES-CBC 256-bit encryption, salted hashing
+  - PBKDF2 SHA-256
 
 **Sources**
 
