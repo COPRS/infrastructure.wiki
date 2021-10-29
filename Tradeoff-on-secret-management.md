@@ -148,7 +148,7 @@ Bitwarden is a free and open-source password management service that stores sens
 - <https://en.wikipedia.org/wiki/Bitwarden>
 - <https://github.com/bitwarden>
 
-## Conclusion
+# Conclusion
 It exists a lot of Secret Vault/Manager, many of these a dedicated to one type of use (I.E configuration management, cloud secret, Devops purpose, etc). This trade of focus on market player which have a good rating and can have feature interesting for our need
 Azure key vault, is interesting with high security (HSM storage) but too dedicated to windows feature
 
