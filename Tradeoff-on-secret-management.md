@@ -1,24 +1,24 @@
 # Market players
 
--   Azure Key Vault
--   Keepas/Lastpass
--   Hashicorp vault
--   CyberArk Conjur -- \> Same as Hashicorp vault with less functionalities
--   Bitwarden
+- Azure Key Vault
+- Keepas/Lastpass
+- Hashicorp vault
+- CyberArk Conjur -- \> Same as Hashicorp vault with less functionalities
+- Bitwarden
 
 # Introduction
 
 This tradeoff aims at comparing secret application management to select the fittest for the needs of COPRS project. To perform this task, this tradeoff will use the following criteria:
--   cloud native
--   Server deployment
--   Traceability, audit, and compliance
--   security level,
--   features,
--   reputation/community,
--   licensing,
--   compatibility with Kubernetes and container technology,
--   cost/resources,
--   hardening ...
+- cloud native
+- Server deployment
+- Traceability, audit, and compliance
+- security level,
+- features,
+- reputation/community,
+- licensing,
+- compatibility with Kubernetes and container technology,
+- cost/resources,
+- hardening ...
 
 # Market players analyze
 
@@ -26,95 +26,95 @@ This tradeoff aims at comparing secret application management to select the fitt
 
 Azure Key Vault is a cloud service for securely storing and accessing secrets. A secret is anything that you want to tightly control access to, such as API keys, passwords, certificates, or cryptographic keys.
 
--   Cloud native -- \>**Yes** - Only accessible from Azure or Windows
--   Server deployment -- \> **No** - No service can be downloaded for Linux
--   API management -- \> **Yes**
--   Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
--   Authentication Local/centralized -- \> **Centralized**
--   Security level -- \> **Very high** - Can be protected by HSM for premium account
--   Features -- \>
-  -   Use identity-based access control instead of cryptographic keys.
-  -   Use standard and recommended encryption algorithms.
-  -   Store keys and secrets in managed key vault service. Control permissions with an access model.
-  -   Rotate keys and other secrets frequently. Replace expired or compromised secrets.
--   Reputation/community -- \> **Medium** – Stackshare Stacks 42 Followers 47
--   Licensing -- \> **Customer based**
--   Compatibility with Kubernetes and container technology **Yes** (plugin C.S.I Container Storage Interface)
--   Cost/resources **0,026 €/10 000 transactions**
--   Hardening -- \> **High** - Software-protected keys in safes (SKU Premium and Standard) FIPS 140-2 niveau 1
+- Cloud native -- \>**Yes** - Only accessible from Azure or Windows
+- Server deployment -- \> **No** - No service can be downloaded for Linux
+- API management -- \> **Yes**
+- Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
+- Authentication Local/centralized -- \> **Centralized**
+- Security level -- \> **Very high** - Can be protected by HSM for premium account
+- Features -- \>
+  - Use identity-based access control instead of cryptographic keys.
+  - Use standard and recommended encryption algorithms.
+  - Store keys and secrets in managed key vault service. Control permissions with an access model.
+  - Rotate keys and other secrets frequently. Replace expired or compromised secrets.
+- Reputation/community -- \> **Medium** – Stackshare Stacks 42 Followers 47
+- Licensing -- \> **Customer based**
+- Compatibility with Kubernetes and container technology **Yes** (plugin C.S.I Container Storage Interface)
+- Cost/resources **0,026 €/10 000 transactions**
+- Hardening -- \> **High** - Software-protected keys in safes (SKU Premium and Standard) FIPS 140-2 niveau 1
 
 **Sources**
--   <https://docs.microsoft.com/en-us/azure/key-vault/general/security-features>
--   https://docs.microsoft.com/en-us/azure/key-vault/managed-hsm/overview
+- <https://docs.microsoft.com/en-us/azure/key-vault/general/security-features>
+- https://docs.microsoft.com/en-us/azure/key-vault/managed-hsm/overview
 
 ## Keepas/Lastpass
 
 Keepass and Lastpass have the same feature (with plugin/addon for keepass). The difference is in the support and better UI for Lastpass, but in case of that Keepass is full free than Lastpass avec paid version (for the support).
 
--   Cloud native -- \> **No**
--   Server deployment -- \> **Yes** – multi-platform
--   API management -- \> **Yes** – Via plugin keerest
--   Traceability, audit, and compliance -- \>**No** -
--   Authentication Local/centralized -- \> **Local or** **Centralized(keerest)**
--   Security level -- \> **Very high** - **Certified by ANSSI**
--   Features -- \>
-  -   Multiple User Keys
-  -   Portable and No Installation Required, Accessibility
-  -   Export To TXT, HTML, XML and CSV Files
-  -   Import from Many File Formats
-  -   Easy Database Transfer
-  -   Support of Password Groups
-  -   Time Fields and Entry Attachments
-  -   Strong Random Password Generator
--   Reputation/community -- \> **High** - Stackshare Stacks 63 Followers 73 and 11.3K GitHub stars and 911 GitHub forks
--   Licensing -- \> **Open Sources** (GNUV2)
--   Compatibility with Kubernetes and container technology -- \> **No**
--   Cost/resources -- \> **3 euro/month** (Lastpass)
--   Hardening -- \> **High**
-  -   Advanced Encryption Standard (AES / Rijndael) 256 bits NIST FIPS 197
-  -   ChaCha20 256 bits RFC 7539
+- Cloud native -- \> **No**
+- Server deployment -- \> **Yes** – multi-platform
+- API management -- \> **Yes** – Via plugin keerest
+- Traceability, audit, and compliance -- \>**No** -
+- Authentication Local/centralized -- \> **Local or** **Centralized(keerest)**
+- Security level -- \> **Very high** - **Certified by ANSSI**
+- Features -- \>
+  - Multiple User Keys
+  - Portable and No Installation Required, Accessibility
+  - Export To TXT, HTML, XML and CSV Files
+  - Import from Many File Formats
+  - Easy Database Transfer
+  - Support of Password Groups
+  - Time Fields and Entry Attachments
+  - Strong Random Password Generator
+- Reputation/community -- \> **High** - Stackshare Stacks 63 Followers 73 and 11.3K GitHub stars and 911 GitHub forks
+- Licensing -- \> **Open Sources** (GNUV2)
+- Compatibility with Kubernetes and container technology -- \> **No**
+- Cost/resources -- \> **3 euro/month** (Lastpass)
+- Hardening -- \> **High**
+  - Advanced Encryption Standard (AES / Rijndael) 256 bits NIST FIPS 197
+  - ChaCha20 256 bits RFC 7539
 
 **Sources**
--   <https://connect.ed-diamond.com/MISC/misc-108/keerest-mettez-du-devops-dans-votre-keepass>
--   <https://www.ssi.gouv.fr/entreprise/certification_cspn/keepass-version-2-10-portable/>
--   <https://keepass.info/plugins.html>
+- <https://connect.ed-diamond.com/MISC/misc-108/keerest-mettez-du-devops-dans-votre-keepass>
+- <https://www.ssi.gouv.fr/entreprise/certification_cspn/keepass-version-2-10-portable/>
+- <https://keepass.info/plugins.html>
 
 ## Hashicorp vault
 
 Hashicorp Vault is a tool for securely accessing secrets. A secret is anything that you want to tightly control access to, such as API keys, passwords, certificates, and more. Vault provides a unified interface to any secret, while providing tight access control and recording a detailed audit log.
 
--   Cloud native -- \> **Yes**
--   Server deployment -- \> **Yes**
--   API management -- \> **Yes** – API/CLI/WEB
--   Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
--   Authentication Local/centralized -- \> **Local or** **Centralized** (OAuth, OpenID Connect compatible)
--   Security level -- \> **Very high**
--   Features -- \>
-  -   Secure Secret Storage: Vault encrypts these secrets prior to writing them to persistent storage
-  -   Dynamic Secrets: Vault can generate secrets on-demand for some systems, such as AWS or SQL databases.
-  -   Data Encryption: Vault can encrypt and decrypt data without storing it.
-  -   Leasing and Renewal: All secrets in Vault have a lease associated with it.
-  -   Revocation: Vault has built-in support for secret revocation
--   Reputation/community -- \> **Very** **High** - Stackshare Stacks 593 Followers 611 and 22K GitHub stars and 3.1K GitHub forks
--   Licensing -- \> **Open Sources** (Open Source Software ("FOSS"))
--   Compatibility with Kubernetes and container technology -- \> **Yes**
--   Cost/resources -- \> **Cloud version: 0,03\$/hr**
--   Hardening -- \> **Very High**
-  -   aes128-gcm96: AES-GCM with a 128-bit AES key and a 96-bit nonce; supports encryption, decryption, key derivation, and convergent encryption
-  -   aes256-gcm96: AES-GCM with a 256-bit AES key and a 96-bit nonce; supports encryption, decryption, key derivation, and convergent encryption (default)
-  -   chacha20-poly1305: ChaCha20-Poly1305 with a 256-bit key; supports encryption, decryption, key derivation, and convergent encryption
-  -   ed25519: Ed25519; supports signing, signature verification, and key derivation
-  -   ecdsa-p256: ECDSA using curve P-256; supports signing and signature verification
-  -   ecdsa-p384: ECDSA using curve P-384; supports signing and signature verification
-  -   ecdsa-p521: ECDSA using curve P-521; supports signing and signature verification
-  -   rsa-2048: 2048-bit RSA key; supports encryption, decryption, signing, and signature verification
-  -   rsa-3072: 3072-bit RSA key; supports encryption, decryption, signing, and signature verification
-  -   rsa-4096: 4096-bit RSA key; supports encryption, decryption, signing, and signature verification
+- Cloud native -- \> **Yes**
+- Server deployment -- \> **Yes**
+- API management -- \> **Yes** – API/CLI/WEB
+- Traceability, audit, and compliance -- \>**Yes** - Log records and audit Secret usage
+- Authentication Local/centralized -- \> **Local or** **Centralized** (OAuth, OpenID Connect compatible)
+- Security level -- \> **Very high**
+- Features -- \>
+  - Secure Secret Storage: Vault encrypts these secrets prior to writing them to persistent storage
+  - Dynamic Secrets: Vault can generate secrets on-demand for some systems, such as AWS or SQL databases.
+  - Data Encryption: Vault can encrypt and decrypt data without storing it.
+  - Leasing and Renewal: All secrets in Vault have a lease associated with it.
+  - Revocation: Vault has built-in support for secret revocation
+- Reputation/community -- \> **Very** **High** - Stackshare Stacks 593 Followers 611 and 22K GitHub stars and 3.1K GitHub forks
+- Licensing -- \> **Open Sources** (Open Source Software ("FOSS"))
+- Compatibility with Kubernetes and container technology -- \> **Yes**
+- Cost/resources -- \> **Cloud version: 0,03\$/hr**
+- Hardening -- \> **Very High**
+  - aes128-gcm96: AES-GCM with a 128-bit AES key and a 96-bit nonce; supports encryption, decryption, key derivation, and convergent encryption
+  - aes256-gcm96: AES-GCM with a 256-bit AES key and a 96-bit nonce; supports encryption, decryption, key derivation, and convergent encryption (default)
+  - chacha20-poly1305: ChaCha20-Poly1305 with a 256-bit key; supports encryption, decryption, key derivation, and convergent encryption
+  - ed25519: Ed25519; supports signing, signature verification, and key derivation
+  - ecdsa-p256: ECDSA using curve P-256; supports signing and signature verification
+  - ecdsa-p384: ECDSA using curve P-384; supports signing and signature verification
+  - ecdsa-p521: ECDSA using curve P-521; supports signing and signature verification
+  - rsa-2048: 2048-bit RSA key; supports encryption, decryption, signing, and signature verification
+  - rsa-3072: 3072-bit RSA key; supports encryption, decryption, signing, and signature verification
+  - rsa-4096: 4096-bit RSA key; supports encryption, decryption, signing, and signature verification
 
 **Sources**
--   <https://github.com/hashicorp/vault>
--   <https://www.socallinuxexpo.org/sites/default/files/presentations/SCALE%202020-Secrets%20Management_0.pdf>
--   <https://blog.wescale.fr/2019/09/11/vault-cookbook/>
+- <https://github.com/hashicorp/vault>
+- <https://www.socallinuxexpo.org/sites/default/files/presentations/SCALE%202020-Secrets%20Management_0.pdf>
+- <https://blog.wescale.fr/2019/09/11/vault-cookbook/>
 
 ## Bitwarden
 
