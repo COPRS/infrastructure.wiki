@@ -1,12 +1,10 @@
-# Networking
-
 This trade-off aims at defining the most suited networking components for the Reference System platform's infrastructure.
 
 The comparisons below address the Ingress Controller and Service Mesh choice.
 
-## Ingress Controller
+# Ingress Controller
 
-### Requirements
+## Requirements
 
 - Management of incoming web traffic, including certificates and TLS management, with high availability
 - Protection/security of http/https endpoints
@@ -15,7 +13,7 @@ The comparisons below address the Ingress Controller and Service Mesh choice.
 - Sending metrics to be monitored
 - Open source solution
 
-### Players
+## Players
 
 | | HTTP | HTTPS | High Availability | Native OpenID Connect integration | Metrics | Open Source
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -29,12 +27,12 @@ The comparisons below address the Ingress Controller and Service Mesh choice.
 <sup>2</sup> Only supported with enterprise/commercial version.  
 <sup>3</sup> Only supported with enterprise/commercial version but can integrate [oauth2-proxy](https://oauth2-proxy.github.io/oauth2-proxy/) through [ForwardAuth](https://doc.traefik.io/traefik/v2.0/middlewares/forwardauth/).
 
-### Conclusion
+## Conclusion
 
 All the solutions are sufficient for Reference System.  
 We prefer APISIX for the OpenID Connect plugin natively supported.
 
-### References
+## References
 
 - [Kubernetes Ingress Controllers, learnk8s.io.](https://docs.google.com/spreadsheets/d/191WWNpjJ2za6-nbG4ZoUMXMpUK8KlCIosvQB0f-oq3k/edit#gid=907731238)
 - [Apache APISIX documentation.](https://apisix.apache.org/docs/ingress-controller/getting-started)
@@ -43,16 +41,16 @@ We prefer APISIX for the OpenID Connect plugin natively supported.
 - [NGINX Ingress Controller documentation.](https://kubernetes.github.io/ingress-nginx/)
 - [Traefik documentation.](https://doc.traefik.io/traefik/)
 
-## Service Mesh
+# Service Mesh
 
-### Requirements
+## Requirements
 
 - Capacity to display communication exchanges between services
 - Block/unblock traffic between services
 - Sending metrics to be monitored
 - Open source solution
 
-### Players
+## Players
 
 | | Control traffic | Display exchanges | High Availability | Metrics | Ideal Ingress Controller | Sidecar | Resources overhead | Egress | Open Source | Support |
 | --- | :---: | :---: | :---: | :---: | --- | --- | --- | :---: | :---: | --- |
@@ -66,7 +64,7 @@ We prefer APISIX for the OpenID Connect plugin natively supported.
 <sup>2</sup> Enterprise grade with Kong Mesh.  
 <sup>3</sup> Only supported with enterprise/commercial version.
 
-### Conclusion 
+## Conclusion 
 
 NGINX Service Mesh require a enterprise grade subscription. Hence, it does not meet the conditions of Reference System.  
 
@@ -75,11 +73,11 @@ Istio became the most popular one thanks to the large feature set it provides pl
 
 On the other hand, Linkerd strength lies in its performances and its ease of use. It also come along interesting features like a service communication map or egress management.
 
-### References
+## References
 
 - [The Service Mesh Landscape](https://layer5.io/service-mesh-landscape)
 - [Service Mesh Comparison](https://servicemesh.es/)
 
-## Conclusion
+# Conclusion
 
 We consider the ingress controller APISIX combined with Linkerd for Service Mesh as the best fit regarding Reference System infrastructure.
