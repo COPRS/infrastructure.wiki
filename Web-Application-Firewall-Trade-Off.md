@@ -6,7 +6,7 @@ It generally analyses HTTP requests ( OSI level 7 ) and checks that no malicious
 To do so, it compares the HTTP requests with a threat database that contains known patterns (XSS, SQL injections, Remote File Inlusion, Remote Code execution, Reverse shell etc..).
 As 0-days are often disclosed, the WAF threats databases/rules needs to be updated as quickly as possible to ensure the best security which implies to have an available security team to look after it.
 
-This trade off will presents differents architectures choices to be implemented.For each architecture it will presents products that could be used.
+This trade off will presents differents architectures choices to be implemented. For each architecture it will presents products that could be used.
 
 # WAF in Apisix
 ![arch1](https://user-images.githubusercontent.com/18145099/162480741-989ea867-6a8e-433f-a33c-3c854515294c.jpeg)
