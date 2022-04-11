@@ -231,7 +231,7 @@ However the pricing startegy is not the same as cloudflare.
 
 # Conclusion
 
-The first solution that consist in using a WAF directly in Apisix seems too complicated and hazadous. It requires to use an external open source library such as Coraza (go) and try to interface it with Apisix or to update the Apisix container image in order to integrate Modsecurity.
+The first solution that consist in using a WAF directly in Apisix seems too complicated and hazardous. It requires to use an external open source library such as Coraza (go) and try to interface it with Apisix or to update the Apisix container image in order to integrate Modsecurity.
 The development/testing endeavour could be heavy for no performances guarantee. Another option consists in waiting for an Apisix plugin as the Apisix community seems to look into solutions for this need. 
 
 The second architecture is simpler, nevertheless it required change in the current architecture and introduces somehow a SPOF.
